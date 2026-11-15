@@ -1,0 +1,4 @@
+Parameter,Mean (mm),Standard Deviation (mm),Standard Error (mm),95% Confidence Interval (mm)
+C (TDV to Pectoralis Minor),27.2,10,1.825741858,"(23.621611712565684, 30.778388287434314)"
+B (TDV to LTV-Axillary Vein Junction),13.1,12.5,2.282177323,"(8.627014640707106, 17.572985359292893)"
+A (LTV to Pectoralis Minor) = C - B,14.1,16.00781059,2.922612986,"(8.37178380644588, 19.82821619355412)"
